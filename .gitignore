@@ -1,0 +1,32 @@
+# Environment variables (sensitive data)
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+my_app.log
+
+# Downloads
+my_music/
+my_music
+
+# Python virtual environment
+.venv/
+.venv
+venv/
+venv
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
